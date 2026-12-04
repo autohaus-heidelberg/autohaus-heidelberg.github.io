@@ -1,0 +1,1 @@
+function e(e=new Date){let t=e.getFullYear();return Array.from({length:Math.max(1,t-2025+1)},(e,n)=>t-n)}export{e as t};

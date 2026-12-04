@@ -1,0 +1,1 @@
+import{W as e}from"./index-BnaSjZQY.js";var t={get:t=>e.get(`/api/anlagen/?year=${t}`)};export{t};

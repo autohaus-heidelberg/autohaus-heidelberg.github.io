@@ -1,0 +1,2 @@
+import{W as e}from"./index-BnaSjZQY.js";var t={get(){return e.get(`/api/buchungen/offene-zahlungen/`)}};function n(e,t,n,r){return[`BCD`,`002`,`1`,`SCT`,``,e.slice(0,70),t.replace(/\s+/g,``).toUpperCase(),`EUR${Number(n).toFixed(2)}`,``,``,r.slice(0,140)].join(`
+`)}function r(e){let t=e.replace(/\s+/g,``).toUpperCase();if(!/^[A-Z]{2}\d{2}[A-Z0-9]{11,30}$/.test(t))return!1;let n=(t.slice(4)+t.slice(0,4)).replace(/[A-Z]/g,e=>String(e.charCodeAt(0)-55)),r=0;for(let e of n)r=(r*10+Number(e))%97;return r===1}export{r as n,t as r,n as t};
