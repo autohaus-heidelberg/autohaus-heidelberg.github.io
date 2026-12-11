@@ -1,0 +1,1 @@
+import{J as e,Y as t,st as n}from"./index-DxYbaeFU.js";var r=null;function i(i,a){let o=e(),s=t();return n({get:()=>{let e=o.query[i];return typeof e==`string`?e:a},set:e=>{let t=r===null,n=r??{...o.query};e===a||e===``?delete n[i]:n[i]=e,r=n,t&&Promise.resolve().then(()=>{let e=r;return r=null,s.replace({query:e??{}})})}})}export{i as t};
