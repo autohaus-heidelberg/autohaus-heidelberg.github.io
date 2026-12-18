@@ -1,0 +1,1 @@
+function e(e){let t=(e||``).trim();return/^https?:\/\//i.test(t)?t:``}export{e as t};
