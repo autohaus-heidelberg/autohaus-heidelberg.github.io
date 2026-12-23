@@ -1,0 +1,1 @@
+import{Vt as e}from"./index-BnBqFCg4.js";import"./services-CsB9DaJl.js";import{c as t}from"./accounting-HC6cDyKM.js";var n=e(null),r=e(!1),i=e(null);function a(){async function e(){r.value=!0,i.value=null;try{n.value=await t.chainCheck()}catch{i.value=`Prüfung konnte nicht geladen werden.`}finally{r.value=!1}}return{report:n,loading:r,error:i,load:e}}export{a as t};
